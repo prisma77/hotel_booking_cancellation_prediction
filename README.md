@@ -54,12 +54,12 @@ pip install pandas scikit-learn
 
 ## 실행 방법
 
-먼저 `booking.csv` 파일 경로가 `booking_status_model.py`의 `CSV_PATH`와 일치하는지 확인합니다.
+`booking.csv` 파일을 `booking_status_model.py`와 같은 폴더에 둔 뒤 실행합니다.
 
 현재 코드 기준:
 
 ```python
-CSV_PATH = Path(r"C:\Users\1\Documents\booking.csv")
+CSV_PATH = Path(__file__).resolve().parent / "booking.csv"
 ```
 
 PowerShell에서 아래 명령어를 실행합니다.
@@ -107,6 +107,7 @@ Actual_Not_Canceled                 536                    4337
 ```text
 .
 ├── README.md
+├── booking.csv
 └── booking_status_model.py
 ```
 

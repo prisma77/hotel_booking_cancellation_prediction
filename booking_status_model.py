@@ -16,7 +16,7 @@ from sklearn.preprocessing import OneHotEncoder
 from sklearn.tree import DecisionTreeClassifier
 
 
-CSV_PATH = Path(r"C:\Users\1\Documents\booking.csv")
+CSV_PATH = Path(__file__).resolve().parent / "booking.csv"
 TARGET_COLUMN = "booking status"
 ID_COLUMN = "Booking_ID"
 POSITIVE_LABEL = "Canceled"
